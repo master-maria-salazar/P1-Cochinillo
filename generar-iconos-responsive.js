@@ -1,28 +1,28 @@
-
 const sharp = require("sharp");
 const fs = require("fs/promises");
 const path = require("path");
 
+const carpetaOrigen = path.join(__dirname, "img");
+const carpetaDestino = path.join(__dirname, "img-optimizadas");
+
+const iconos = [
+    "icon-tradicion",
+    "icon-recetas",
+    "icon-horno"
+];
+
+// Los iconos se muestran a 75 px en CSS.
+// Se generan versiones para pantallas 1x, 2x y 3x.
+const tamanos = [75, 150, 225];
+
 async function generarIconosResponsive() {
-    const origen = path.join(process.cwd(), "img");
-    const destino = path.join(process.cwd(), "img-optimizadas");
-
-    const iconos = [
-        "icon-tradicion",
-        "icon-recetas",
-        "icon-horno"
-    ];
-
-    const tamanos = [168, 336, 504];
-
-    await fs.mkdir(destino, { recursive: true });
+    await fs.mkdir(carpetaDestino, { recursive: true });
 
     console.log("GENERANDO ICONOS RESPONSIVE\n");
 
     for (const nombre of iconos) {
-
         const archivoOrigen = path.join(
-            origen,
+            carpetaOrigen,
             `${nombre}.png`
         );
 
@@ -37,9 +37,8 @@ async function generarIconosResponsive() {
         console.log(`Procesando ${nombre}.png`);
 
         for (const ancho of tamanos) {
-
             const archivoDestino = path.join(
-                destino,
+                carpetaDestino,
                 `${nombre}-${ancho}.webp`
             );
 
@@ -52,7 +51,8 @@ async function generarIconosResponsive() {
                 })
                 .webp({
                     quality: 80,
-                    effort: 6
+                    effort: 6,
+                    alphaQuality: 100
                 })
                 .toFile(archivoDestino);
 
@@ -67,7 +67,7 @@ async function generarIconosResponsive() {
         console.log("------------------------------");
     }
 
-    console.log("\nGeneración de iconos terminada.");
+    console.log("\nGeneración de iconos responsive terminada.");
 }
 
 generarIconosResponsive().catch((error) => {
