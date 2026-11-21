@@ -439,6 +439,7 @@ h3 {
 .pie-superior li {
     margin-bottom: 10px;
 }
+
 .pie-superior a {
     text-decoration: none;
 }
@@ -563,7 +564,7 @@ h3 {
 .etiqueta-receta {
     margin-top: 0;
     margin-bottom: 10px;
-    color: #b94f24;
+    color: #863817;
     font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
@@ -944,6 +945,7 @@ h3 {
         height: 400px;
     }
 }
+
 @media (max-width: 600px) {
 
     .seccion {
@@ -1386,6 +1388,7 @@ h3 {
             url("../img-optimizadas/hero-cochinillo-480.webp");
     }
 }
+
 .marco-icono-consejo {
     width: 140px;
     height: 140px;

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -10,7 +11,7 @@
     <meta name="description"
         content="Descubre recetas de cochinillo asado, desde la preparación al horno hasta versiones acompañadas de patatas.">
 
-    <link rel="icon" href="img/favicon.png">
+    <link rel="icon" href="img-optimizadas/favicon.webp" type="image/webp">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +33,11 @@
 
             <a href="index.html">
                 <img
-                    src="img/logo-cochinillo.png"
+                    src="img-optimizadas/logo-cochinillo-180.webp"
+                    srcset="
+                        img-optimizadas/logo-cochinillo-180.webp 1x,
+                        img-optimizadas/logo-cochinillo-360.webp 2x
+                    "
                     alt="Cochinillo"
                     class="logo">
             </a>
@@ -96,8 +101,18 @@
                         data-aos="fade-up">
 
                         <img
-                            src="img/receta-horno.png"
-                            alt="Cochinillo asado al horno con piel dorada y crujiente">
+                            src="img-optimizadas/receta-horno-800.webp"
+                            srcset="
+                                img-optimizadas/receta-horno-480.webp 480w,
+                                img-optimizadas/receta-horno-800.webp 800w,
+                                img-optimizadas/receta-horno-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
+                            alt="Cochinillo asado al horno con piel dorada y crujiente"
+                            width="800"
+                            height="600"
+                            loading="lazy"
+                            decoding="async">
 
                         <div class="contenido-receta">
 
@@ -131,8 +146,18 @@
                         data-aos-delay="100">
 
                         <img
-                            src="img/receta-creativa.png"
-                            alt="Cochinillo acompañado de patatas y guarnición">
+                            src="img-optimizadas/receta-creativa-800.webp"
+                            srcset="
+                                img-optimizadas/receta-creativa-480.webp 480w,
+                                img-optimizadas/receta-creativa-800.webp 800w,
+                                img-optimizadas/receta-creativa-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
+                            alt="Cochinillo acompañado de patatas y guarnición"
+                            width="800"
+                            height="600"
+                            loading="lazy"
+                            decoding="async">
 
                         <div class="contenido-receta">
 
@@ -225,9 +250,13 @@
                 <div class="pie-marca">
 
                     <img
-                        src="img/logo-cochinillo-footer.png"
+                        src="img-optimizadas/logo-cochinillo-footer.webp"
                         alt="Cochinillo"
-                        class="logo-footer">
+                        class="logo-footer"
+                        width="180"
+                        height="60"
+                        loading="lazy"
+                        decoding="async">
 
                     <p>
                         Tradición, recetas y cultura gastronómica
