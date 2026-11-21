@@ -21,7 +21,6 @@
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
-
 <body>
 
     <a href="#contenido-principal" class="enlace-saltar">
@@ -34,7 +33,11 @@
 
             <a href="index.html">
                 <img
-                    src="img/logo-cochinillo.png"
+                    src="img-optimizadas/logo-cochinillo-180.webp"
+                    srcset="
+                        img-optimizadas/logo-cochinillo-180.webp 1x,
+                        img-optimizadas/logo-cochinillo-360.webp 2x
+                    "
                     alt="Cochinillo"
                     class="logo">
             </a>
@@ -90,9 +93,21 @@
 
         <div class="imagen-destacada-receta">
 
-            <img
-                src="img/receta-horno.png"
-                alt="Cochinillo asado al horno con la piel dorada y crujiente">
+            <picture>
+
+                <source
+                    media="(max-width: 600px)"
+                    srcset="img-optimizadas/receta-horno-mobile.webp">
+
+                <source
+                    media="(max-width: 900px)"
+                    srcset="img-optimizadas/receta-horno-800.webp">
+
+                <img
+                    src="img-optimizadas/receta-horno-1200.webp"
+                    alt="Cochinillo asado al horno con la piel dorada y crujiente">
+
+            </picture>
 
         </div>
 
@@ -194,7 +209,13 @@
                     <div>
 
                         <img
-                            src="img/det1-preparacion.png"
+                            src="img-optimizadas/det1-preparacion-800.webp"
+                            srcset="
+                                img-optimizadas/det1-preparacion-480.webp 480w,
+                                img-optimizadas/det1-preparacion-800.webp 800w,
+                                img-optimizadas/det1-preparacion-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
                             alt="Cochinillo preparado antes de introducirlo en el horno"
                             class="imagen-receta">
 
@@ -218,7 +239,6 @@
                 <h2>
                     Preparación
                 </h2>
-
 
                 <ol class="pasos-receta">
 
@@ -296,7 +316,13 @@
             <div class="contenedor">
 
                 <img
-                    src="img/det1-horno.png"
+                    src="img-optimizadas/det1-horno-800.webp"
+                    srcset="
+                        img-optimizadas/det1-horno-480.webp 480w,
+                        img-optimizadas/det1-horno-800.webp 800w,
+                        img-optimizadas/det1-horno-1200.webp 1200w
+                    "
+                    sizes="(max-width: 1200px) 100vw, 1200px"
                     alt="Cochinillo dorándose durante el proceso de asado">
 
             </div>
@@ -313,7 +339,13 @@
                     <div>
 
                         <img
-                            src="img/det1-resultado.png"
+                            src="img-optimizadas/det1-resultado-800.webp"
+                            srcset="
+                                img-optimizadas/det1-resultado-480.webp 480w,
+                                img-optimizadas/det1-resultado-800.webp 800w,
+                                img-optimizadas/det1-resultado-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
                             alt="Cochinillo asado terminado y preparado para servir"
                             class="imagen-receta">
 
@@ -418,7 +450,7 @@
                 <div class="pie-marca">
 
                     <img
-                        src="img/logo-cochinillo-footer.png"
+                        src="img-optimizadas/logo-cochinillo-footer.webp"
                         alt="Cochinillo"
                         class="logo-footer">
 
@@ -428,7 +460,6 @@
                     </p>
 
                 </div>
-
 
                 <nav aria-label="Navegación del pie">
 
@@ -498,7 +529,6 @@
                     name="nombre"
                     required>
 
-
                 <label for="email-contacto">
                     Correo electrónico
                 </label>
@@ -509,7 +539,6 @@
                     name="email"
                     required>
 
-
                 <label for="mensaje">Mensaje</label>
 
                 <textarea
@@ -518,7 +547,6 @@
                     rows="5"
                     required>
                 </textarea>
-
 
                 <button
                     type="submit"

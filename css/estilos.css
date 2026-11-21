@@ -200,7 +200,7 @@ h3 {
     min-height: 540px;
     background-image:
         linear-gradient(rgba(30, 18, 12, 0.42), rgba(30, 18, 12, 0.42)),
-        url("../img/hero-cochinillo.png");
+        url("../img-optimizadas/hero-cochinillo.webp");
     background-size: cover;
     background-position: center;
     position: relative;
@@ -439,7 +439,6 @@ h3 {
 .pie-superior li {
     margin-bottom: 10px;
 }
-
 .pie-superior a {
     text-decoration: none;
 }
@@ -846,7 +845,9 @@ h3 {
     margin-bottom: 0;
 }
 
+
 @media (max-width: 900px) {
+
     .contenedor {
         padding-left: 25px;
         padding-right: 25px;
@@ -943,8 +944,8 @@ h3 {
         height: 400px;
     }
 }
-
 @media (max-width: 600px) {
+
     .seccion {
         padding-top: 50px;
         padding-bottom: 50px;
@@ -1077,6 +1078,7 @@ h3 {
     }
 }
 
+
 .enlace-tarjeta {
     display: block;
     text-decoration: none;
@@ -1096,5 +1098,274 @@ h3 {
             background-color: #863817;
             border-color: #863817;
         }
+    }
+}
+
+
+/* SVG animado de la portada */
+
+.svg-horno {
+    width: 180px;
+    margin: 25px auto 40px;
+}
+
+.svg-horno svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.horno-cuerpo {
+    fill: #b94f24;
+}
+
+.horno-puerta {
+    fill: #33261f;
+}
+
+.horno-mando {
+    fill: #ffffff;
+}
+
+.vapor {
+    fill: none;
+    stroke: #b94f24;
+    stroke-width: 5;
+    stroke-linecap: round;
+    opacity: 0;
+    animation: subir-vapor 2.2s ease-in-out infinite;
+}
+
+.vapor-2 {
+    animation-delay: 0.4s;
+}
+
+.vapor-3 {
+    animation-delay: 0.8s;
+}
+
+@keyframes subir-vapor {
+
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .vapor {
+        animation: none;
+        opacity: 1;
+    }
+
+}
+
+.imagen-clip-arevalo {
+    width: 260px;
+    height: 260px;
+    margin: 0 auto 28px;
+    object-fit: cover;
+    object-position: center;
+
+    clip-path: polygon(
+        50% 0%,
+        63% 10%,
+        82% 7%,
+        91% 25%,
+        100% 50%,
+        90% 68%,
+        93% 88%,
+        70% 91%,
+        50% 100%,
+        31% 91%,
+        8% 92%,
+        11% 69%,
+        0% 50%,
+        10% 30%,
+        7% 9%,
+        31% 12%
+    );
+
+    transition:
+        transform 0.35s ease,
+        clip-path 0.35s ease;
+}
+
+.imagen-clip-arevalo:hover {
+    transform: scale(1.04);
+
+    clip-path: polygon(
+        50% 3%,
+        66% 8%,
+        84% 12%,
+        91% 30%,
+        97% 50%,
+        89% 70%,
+        88% 88%,
+        68% 92%,
+        50% 97%,
+        30% 91%,
+        12% 87%,
+        9% 68%,
+        3% 50%,
+        11% 29%,
+        12% 12%,
+        32% 9%
+    );
+}
+
+@media (max-width: 600px) {
+
+    .imagen-clip-arevalo {
+        width: 220px;
+        height: 220px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .imagen-clip-arevalo {
+        transition: none;
+    }
+
+}
+
+.tarjeta-info {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.tarjeta-info:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(51, 38, 31, 0.14);
+}
+
+.boton,
+.boton-contacto,
+.formulario-newsletter button {
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.boton:hover,
+.boton-contacto:hover,
+.formulario-newsletter button:hover {
+    transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tarjeta-info,
+    .boton,
+    .boton-contacto,
+    .formulario-newsletter button {
+        transition: none;
+    }
+
+    .tarjeta-info:hover,
+    .boton:hover,
+    .boton-contacto:hover,
+    .formulario-newsletter button:hover {
+        transform: none;
+    }
+
+}
+
+.recetas-destacadas .tarjeta-receta {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.recetas-destacadas .tarjeta-receta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(51, 38, 31, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .recetas-destacadas .tarjeta-receta {
+        transition: none;
+    }
+
+    .recetas-destacadas .tarjeta-receta:hover {
+        transform: none;
+    }
+
+}
+
+.tarjeta-receta.enlace-tarjeta .boton {
+    background-color: transparent;
+    color: #b94f24;
+    border: 1px solid #b94f24;
+}
+
+.tarjeta-receta.enlace-tarjeta .boton:hover,
+.tarjeta-receta.enlace-tarjeta .boton:focus-visible,
+.tarjeta-receta.enlace-tarjeta .boton:active {
+    background-color: #b94f24;
+    color: #ffffff;
+    border-color: #b94f24;
+}
+
+@media (hover: none) {
+    .tarjeta-receta.enlace-tarjeta .boton {
+        background-color: #b94f24;
+        color: #ffffff;
+        border-color: #b94f24;
+    }
+}
+
+.tarjeta-receta {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.recetas-destacadas .tarjeta-receta:hover,
+.listado-recetas .tarjeta-receta:hover,
+.tarjeta-receta.enlace-tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(51, 38, 31, 0.14);
+}
+
+.tarjeta-receta .boton {
+    background-color: transparent;
+    color: #b94f24;
+    border: 1px solid #b94f24;
+}
+
+.tarjeta-receta:hover .boton,
+.tarjeta-receta:focus-within .boton,
+.tarjeta-receta:active .boton {
+    background-color: #b94f24;
+    color: #ffffff;
+    border-color: #b94f24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta-receta {
+        transition: none;
+    }
+
+    .recetas-destacadas .tarjeta-receta:hover,
+    .listado-recetas .tarjeta-receta:hover,
+    .tarjeta-receta.enlace-tarjeta:hover {
+        transform: none;
     }
 }

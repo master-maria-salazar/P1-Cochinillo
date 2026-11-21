@@ -34,7 +34,11 @@
 
             <a href="index.html">
                 <img
-                    src="img/logo-cochinillo.png"
+                    src="img-optimizadas/logo-cochinillo-180.webp"
+                    srcset="
+                        img-optimizadas/logo-cochinillo-180.webp 1x,
+                        img-optimizadas/logo-cochinillo-360.webp 2x
+                    "
                     alt="Cochinillo"
                     class="logo">
             </a>
@@ -91,7 +95,13 @@
         <div class="imagen-destacada-receta">
 
             <img
-                src="img/receta-creativa.png"
+                src="img-optimizadas/receta-creativa-800.webp"
+                srcset="
+                    img-optimizadas/receta-creativa-480.webp 480w,
+                    img-optimizadas/receta-creativa-800.webp 800w,
+                    img-optimizadas/receta-creativa-1200.webp 1200w
+                "
+                sizes="100vw"
                 alt="Cochinillo asado acompañado de patatas y guarnición">
 
         </div>
@@ -193,7 +203,13 @@
                     <div>
 
                         <img
-                            src="img/det2-preparacion.png"
+                            src="img-optimizadas/det2-preparacion-800.webp"
+                            srcset="
+                                img-optimizadas/det2-preparacion-480.webp 480w,
+                                img-optimizadas/det2-preparacion-800.webp 800w,
+                                img-optimizadas/det2-preparacion-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
                             alt="Patatas, cebolla y cochinillo preparados antes del horneado"
                             class="imagen-receta">
 
@@ -218,14 +234,10 @@
                     Preparación
                 </h2>
 
-
                 <ol class="pasos-receta">
 
                     <li>
-
-                        <h3>
-                            Preparar las patatas
-                        </h3>
+                        <h3>Preparar las patatas</h3>
 
                         <p>
                             Pelamos las patatas y las cortamos en trozos
@@ -233,67 +245,46 @@
                             ambos ingredientes en el fondo de una fuente
                             apta para horno.
                         </p>
-
                     </li>
 
-
                     <li>
-
-                        <h3>
-                            Añadir los aromas
-                        </h3>
+                        <h3>Añadir los aromas</h3>
 
                         <p>
                             Incorporamos los ajos, un poco de aceite de oliva,
                             sal y las hierbas aromáticas. Añadimos una pequeña
                             cantidad de agua o caldo para facilitar la cocción.
                         </p>
-
                     </li>
 
-
                     <li>
-
-                        <h3>
-                            Colocar el cochinillo
-                        </h3>
+                        <h3>Colocar el cochinillo</h3>
 
                         <p>
                             Colocamos el cochinillo sobre la guarnición,
                             procurando que la piel quede bien expuesta y
                             no permanezca en contacto directo con el líquido.
                         </p>
-
                     </li>
 
-
                     <li>
-
-                        <h3>
-                            Hornear lentamente
-                        </h3>
+                        <h3>Hornear lentamente</h3>
 
                         <p>
                             Cocinamos el conjunto a temperatura moderada
                             para que la carne quede tierna y las patatas
                             se vayan cocinando con los jugos del asado.
                         </p>
-
                     </li>
 
-
                     <li>
-
-                        <h3>
-                            Dorar al final
-                        </h3>
+                        <h3>Dorar al final</h3>
 
                         <p>
                             Durante los últimos minutos aumentamos ligeramente
                             la temperatura del horno para conseguir una piel
                             dorada y crujiente.
                         </p>
-
                     </li>
 
                 </ol>
@@ -308,7 +299,13 @@
             <div class="contenedor">
 
                 <img
-                    src="img/det2-horno.png"
+                    src="img-optimizadas/det2-horno-800.webp"
+                    srcset="
+                        img-optimizadas/det2-horno-480.webp 480w,
+                        img-optimizadas/det2-horno-800.webp 800w,
+                        img-optimizadas/det2-horno-1200.webp 1200w
+                    "
+                    sizes="(max-width: 1200px) 100vw, 1200px"
                     alt="Cochinillo y patatas cocinándose juntos en el horno">
 
             </div>
@@ -325,7 +322,13 @@
                     <div>
 
                         <img
-                            src="img/det2-resultado.png"
+                            src="img-optimizadas/det2-resultado-800.webp"
+                            srcset="
+                                img-optimizadas/det2-resultado-480.webp 480w,
+                                img-optimizadas/det2-resultado-800.webp 800w,
+                                img-optimizadas/det2-resultado-1200.webp 1200w
+                            "
+                            sizes="(max-width: 900px) 100vw, 50vw"
                             alt="Cochinillo asado servido con patatas y cebolla"
                             class="imagen-receta">
 
@@ -427,7 +430,7 @@
                 <div class="pie-marca">
 
                     <img
-                        src="img/logo-cochinillo-footer.png"
+                        src="img-optimizadas/logo-cochinillo-footer.webp"
                         alt="Cochinillo"
                         class="logo-footer">
 
@@ -437,7 +440,6 @@
                     </p>
 
                 </div>
-
 
                 <nav aria-label="Navegación del pie">
 
@@ -507,7 +509,6 @@
                     name="nombre"
                     required>
 
-
                 <label for="email-contacto">
                     Correo electrónico
                 </label>
@@ -518,7 +519,6 @@
                     name="email"
                     required>
 
-
                 <label for="mensaje">Mensaje</label>
 
                 <textarea
@@ -527,7 +527,6 @@
                     rows="5"
                     required>
                 </textarea>
-
 
                 <button
                     type="submit"

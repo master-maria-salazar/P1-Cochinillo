@@ -29,6 +29,7 @@
     "msgpackr-extract@3.0.4": true
   },
   "dependencies": {
-    "aos": "^2.3.4"
+    "aos": "^2.3.4",
+    "sharp": "^0.35.5"
   }
 }
