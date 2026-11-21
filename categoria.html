@@ -28,22 +28,16 @@
     </a>
 
     <header class="cabecera">
-
         <div class="contenedor cabecera-contenido">
 
             <a href="index.html">
                 <img
-                    src="img-optimizadas/logo-cochinillo-180.webp"
-                    srcset="
-                        img-optimizadas/logo-cochinillo-180.webp 1x,
-                        img-optimizadas/logo-cochinillo-360.webp 2x
-                    "
+                    src="img/logo-cochinillo.png"
                     alt="Cochinillo"
                     class="logo">
             </a>
 
             <nav class="menu-principal" aria-label="Navegación principal">
-
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="categoria.html">Recetas</a></li>
@@ -58,11 +52,9 @@
                         </button>
                     </li>
                 </ul>
-
             </nav>
 
         </div>
-
     </header>
 
 
@@ -98,21 +90,13 @@
 
                 <div class="tarjetas-recetas">
 
-                    <!-- Primera receta -->
-
                     <a
                         href="det1.html"
                         class="tarjeta-receta enlace-tarjeta"
                         data-aos="fade-up">
 
                         <img
-                            src="img-optimizadas/receta-horno-800.webp"
-                            srcset="
-                                img-optimizadas/receta-horno-480.webp 480w,
-                                img-optimizadas/receta-horno-800.webp 800w,
-                                img-optimizadas/receta-horno-1200.webp 1200w
-                            "
-                            sizes="(max-width: 900px) 100vw, 50vw"
+                            src="img/receta-horno.png"
                             alt="Cochinillo asado al horno con piel dorada y crujiente">
 
                         <div class="contenido-receta">
@@ -140,22 +124,14 @@
                     </a>
 
 
-                    <!-- Segunda receta -->
-
                     <a
                         href="det2.html"
                         class="tarjeta-receta enlace-tarjeta"
                         data-aos="fade-up"
-                        data-aos-delay="150">
+                        data-aos-delay="100">
 
                         <img
-                            src="img-optimizadas/receta-creativa-800.webp"
-                            srcset="
-                                img-optimizadas/receta-creativa-480.webp 480w,
-                                img-optimizadas/receta-creativa-800.webp 800w,
-                                img-optimizadas/receta-creativa-1200.webp 1200w
-                            "
-                            sizes="(max-width: 900px) 100vw, 50vw"
+                            src="img/receta-creativa.png"
                             alt="Cochinillo acompañado de patatas y guarnición">
 
                         <div class="contenido-receta">
@@ -193,12 +169,29 @@
 
             <div class="contenedor">
 
-                <div class="bloque-consejo">
+                <div class="bloque-consejo" data-aos="fade-up">
 
-                    <img
-                        src="img-optimizadas/icon-horno.webp"
-                        alt=""
-                        class="icono-consejo">
+                    <div class="marco-icono-consejo">
+                        <picture>
+                            <source
+                                srcset="
+                                    img-optimizadas/icon-horno-75.webp 75w,
+                                    img-optimizadas/icon-horno-150.webp 150w,
+                                    img-optimizadas/icon-horno-225.webp 225w
+                                "
+                                sizes="96px"
+                                type="image/webp">
+
+                            <img
+                                src="img-optimizadas/icon-horno-150.webp"
+                                alt="Icono de horno"
+                                class="icono-consejo"
+                                width="96"
+                                height="96"
+                                loading="lazy"
+                                decoding="async">
+                        </picture>
+                    </div>
 
                     <div>
 
@@ -232,7 +225,7 @@
                 <div class="pie-marca">
 
                     <img
-                        src="img-optimizadas/logo-cochinillo-footer.webp"
+                        src="img/logo-cochinillo-footer.png"
                         alt="Cochinillo"
                         class="logo-footer">
 
@@ -242,6 +235,7 @@
                     </p>
 
                 </div>
+
 
                 <nav aria-label="Navegación del pie">
 
@@ -315,6 +309,7 @@
                     name="nombre"
                     required>
 
+
                 <label for="email-contacto">
                     Correo electrónico
                 </label>
@@ -325,6 +320,7 @@
                     name="email"
                     required>
 
+
                 <label for="mensaje">Mensaje</label>
 
                 <textarea
@@ -333,6 +329,7 @@
                     rows="5"
                     required>
                 </textarea>
+
 
                 <button
                     type="submit"
